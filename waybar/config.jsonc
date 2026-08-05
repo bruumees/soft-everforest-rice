@@ -1,0 +1,33 @@
+{
+    "layer": "top",
+    "height": 28,
+    "margin-top": 4,
+    "margin-left":8,
+    "margin-right":8,
+    "reload_style_on_change" : true,
+    "modules-left": ["hyprland/workspaces",  "hyprland/window"],
+    "modules-center": ["hyprland/submap"],
+    "modules-right": ["cpu", "memory", "network", "pulseaudio", "battery", "clock"],
+    "hyprland/window": {
+        "max-length": 50
+    },
+    "battery": {
+        "format": "{capacity}% {icon}",
+        "format-icons": ["", "", "", "", ""]
+    },
+    "clock": {
+        "format-alt": "{:%a, %d. %b  %H:%M}",
+        "tooltip-format": "<tt>:{calendar}</tt>"
+    },
+    "network": {
+        "format": "{icon}  {essid}",
+        "format-icons": [""]
+    },
+    "cpu": {
+        "format": "{icon}  {usage}%",
+        "format-icons": [""]
+    },
+    "memory": {
+        "format": "  {percentage}%",
+    }
+}
